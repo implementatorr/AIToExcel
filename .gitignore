@@ -1,0 +1,8 @@
+venv/
+.env
+.env.example
+__pycache__/
+*.pyc
+~$*.xlsx
+.idea/
+.vscode/
