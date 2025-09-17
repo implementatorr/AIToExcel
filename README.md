@@ -52,7 +52,7 @@ It allows users to type a natural language request (e.g.
 - gpt-5: $1.25/input, $10.00/output per 1M tokens – expensive, overkill for simple formula generation
 - gpt-4.1: $2.00/input, $8.00/output per 1M tokens – expensive, better to use mini
 
---
+---
 
 ## 🔧 Configuration  
 
